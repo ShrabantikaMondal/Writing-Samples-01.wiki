@@ -1,8 +1,6 @@
 # Table Of Contents
-1. [My Topic Title](#My-Topic-Title)
-2. [my topic subtitle](#my-topic-subtitle)
-
-
+1. [My Topic Title](#Heading-1)
+2. [my topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
 
 
 # Heading 1
@@ -21,7 +19,9 @@ Here is my text.
 | col2 | col2 text |
 | col3 | col3 text |
 
-## Heading 2
+![ An image of a mountain. ](https://github.com/ShrabantikaMondal/Writing-Samples-01/blob/main/Image%20(5).jpg) 
+
+## This is a long title for a place to link to
 
 ### Heading 3
 
