@@ -1,5 +1,5 @@
 ### Summary
-Here I will write the features of product X or the features of Gmail.
+e I will write the features of product X or the features of Gmail.
 
 ### Detailed Overview
 Gmail provides:
