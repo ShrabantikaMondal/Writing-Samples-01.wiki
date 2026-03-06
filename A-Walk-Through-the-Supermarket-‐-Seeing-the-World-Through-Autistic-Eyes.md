@@ -1,3 +1,9 @@
+> **Disclaimer:** This blog is a storytelling sample created for one of my clients and is included here as part of my technical writing portfolio. It is shared only to demonstrate my writing approach and storytelling style. The content is presented for reference purposes and does not represent an official publication or distribution of the client’s material.
+
+_Read Time_: 3-5 minutes
+***
+
+
 # Table Of Contents
 1. [A Walk Through the Supermarket Seeing the World Through Autistic Eyes](#A-Walk-Through-the-Supermarket-Seeing-the-World-Through-Autistic-Eyes)
 2. [When Everyday Spaces Become Too Much](#when-everyday-spaces-become-too-much)
@@ -159,5 +165,4 @@ Sometimes, understanding begins with simply seeing the world through someone els
 
  
 #AutismAwareness #VRExperience #Neurodiversity #Inclusion #SensoryOverload #PROVENReality #ASD #ADHD 
-Last weekend, I walked into a supermarket. 
 
