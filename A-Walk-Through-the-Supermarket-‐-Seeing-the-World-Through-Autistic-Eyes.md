@@ -3,6 +3,8 @@
 _Read Time_: 3-5 minutes
 ***
 
+![ An image of children. ](https://github.com/ShrabantikaMondal/Writing-Samples-01/blob/main/A%20Walk%20Through.png)
+
 
 # Table Of Contents
 1. [A Walk Through the Supermarket Seeing the World Through Autistic Eyes](#A-Walk-Through-the-Supermarket-Seeing-the-World-Through-Autistic-Eyes)
